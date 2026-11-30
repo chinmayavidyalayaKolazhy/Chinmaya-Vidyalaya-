@@ -45,7 +45,7 @@ export const facilities = [
     introduction: 'Technology-supported classroom learning.',
     description: ["Smart Class programme transforms our present day classrooms into technology enabled classrooms. It has revolutionized the way a teacher teaches in the classroom making the learning process both cognitive and constructive. It is an innovative technology that helps the students to benefit from animations and audio visual inputs based on the topics learnt. The digitalized classes offer a practical approach which focuses on the child's interest and helps them to be cognizant of the wide diversity of learning styles. This technology offers suitable aid for students from KG to Plus Two. We hope to provide our children the best solution to develop both in the cognitive and intellectual level."],
     aliases: ['smart class', 'digital', 'animations', 'classrooms'],
-    photos: [photo('digital-classrooms.jpg', 514, 385, 'Teacher and students in a digital classroom, with a play symbol visible in the still photograph', 'Digital Classrooms — still photograph.', 'DIGITAL CLASSROOMS.pdf', 1, 10)],
+    photos: [photo('digital-classrooms.jpg', 1280, 853, 'Student writing in a classroom while classmates learn at their desks', 'Students learning in the classroom.', 'DIGITAL CLASSROOMS.pdf', 1, 10)],
     video: null, source: { file: 'DIGITAL CLASSROOMS.pdf', pages: [1, 2] },
   },
   {
@@ -53,7 +53,7 @@ export const facilities = [
     description: ['The campus has three playgrounds - Football Court, Basketball Court, 800 mt. Track etc.'],
     aliases: ['playground', 'playpen', 'ground', 'football', 'track', 'sports'],
     photos: [
-      photo('playground.jpg', 572, 320, 'Broad school ground bordered by trees and campus buildings', 'The school playground.', 'PLAYGROUND.pdf', 1, 12),
+      photo('playground.jpg', 853, 1280, 'Students playing on the school playground slide', 'Students enjoying the playground slide.', 'PLAYGROUND.pdf', 1, 12),
       photo('football-ground.jpg', 550, 384, 'Goalposts on a grass playing ground beside a tree-lined boundary', 'A goalpost view of the playing ground.', 'PLAYGROUND.pdf', 2, 36),
     ],
     relatedPhotoSources: [basketballAdditional], relatedFacilities: ['basketball-court'],

@@ -2,10 +2,10 @@ import EnquiryButton from '../enquiry/EnquiryButton';
 import { useEffect, useState } from 'react';
 import reference from '../../assets/images/hero/design-reference.png';
 import campus from '../../assets/images/hero/campus.jpeg';
-import kindergarten from '../../assets/images/kindergarten.png';
-import soccer from '../../assets/images/soccer.png';
-import studentTrophy from '../../assets/images/student-trophy.png';
-import bharatanatyam from '../../assets/images/bharatanatyam.png';
+import kindergarten from '../../assets/images/kindergarten.jpeg';
+import soccer from '../../assets/images/soccer.jpg';
+import studentTrophy from '../../assets/images/student-trophy.jpg';
+import bharatanatyam from '../../assets/images/bharatanatyam.jpeg';
 import About from '../../pages/About/About';
 import './HomeSections.css';
 
@@ -13,7 +13,7 @@ const features = ['Play-based learning', 'Caring and experienced teachers', 'Saf
 const highlights = [
   { title: <>Our students<br />make us <em>proud.</em></>, text: 'From academic excellence to sports, arts and cultural achievements, we celebrate the curiosity, dedication and talents of our students.', image: studentTrophy, label: 'Smiling student holding a gold trophy while classmates applaud' },
   { title: <>Learning teamwork.<br />Growing in <em>confidence.</em></>, text: 'On the playing field, children discover the joy of participation, build resilience and learn to support one another.', image: soccer, label: 'Schoolboys playing football together on a green field' },
-  { title: <>Creative expression.<br />A world of <em>possibilities.</em></>, text: 'Arts and cultural activities give every child opportunities to express themselves and connect with our rich traditions.', image: bharatanatyam, label: 'Children performing Bharatanatyam in colourful traditional costumes' },
+  { title: <>Creative expression.<br />A world of <em>possibilities.</em></>, text: 'Arts and cultural activities give every child opportunities to express themselves and connect with our rich traditions.', image: bharatanatyam, label: 'Students performing Bharatanatyam at Chinmaya Vidyalaya' },
 ];
 
 function Photo({ crop: [x, y, width, height] = [0, 0, 1, 1], image, label, className = '' }) {
@@ -43,7 +43,7 @@ export default function HomeSections() {
   return <>
     <section className="home-section kindergarten" id="kindergarten" aria-labelledby="kindergarten-title">
       <div className="section-shell kindergarten__grid">
-        <img src={kindergarten} alt="Kindergarten children exploring colourful wooden blocks together in a classroom" className="kindergarten__photo" width="1536" height="1024" loading="lazy" />
+        <img src={kindergarten} alt="Kindergarten student with a backpack standing at the school entrance" className="kindergarten__photo" width="853" height="1280" loading="lazy" />
         <div className="section-copy"><p className="eyebrow">Kindergarten</p><h2 id="kindergarten-title">Little steps.<br /><em>Big beginnings.</em></h2><p>Our Kindergarten (LKG &amp; UKG) provides a warm, nurturing and joyful environment where children discover, explore and grow with confidence.</p><a className="button button--primary" href="mailto:chinvidhya@gmail.com?subject=Kindergarten%20enquiry">Explore Kindergarten <span aria-hidden="true">⟶</span></a></div>
         <ul className="kindergarten__features">{features.map((feature, index) => <li key={feature}><span className="feature-icon"><FeatureIcon index={index} /></span><span>{feature}</span></li>)}</ul>
       </div>

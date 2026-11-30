@@ -18,6 +18,7 @@ const pageMetadata = {
   'cbse-declarations': { title: 'Declarations | CBSE | Chinmaya Vidyalaya Kolazhy', description: 'Read and download school declarations on homework, single-shift operation, science practicals and the 2025–2026 textbook list.' },
   'cbse-accreditation': { title: 'Accreditation | CBSE | Chinmaya Vidyalaya Kolazhy', description: 'View school information and non-teaching, primary and nursery staff records.' },
   'cbse-affiliation': { title: 'Affiliation | CBSE | Chinmaya Vidyalaya Kolazhy', description: 'View affiliation supporting documents, governing body records, textbooks, land documents, affidavits and the sample transfer certificate.' },
+  'cbse-transfer-certificate': { title: 'Transfer Certificates | CBSE | Chinmaya Vidyalaya Kolazhy', description: 'View the school’s transfer certificate records.' },
   contact: { title: 'Contact Us | Chinmaya Vidyalaya Kolazhy', description: 'Contact Chinmaya Vidyalaya Kolazhy by email, WhatsApp or phone. Find our campus location and directions.' },
   achievements: { title: 'Achievements | Chinmaya Vidyalaya Kolazhy', description: 'Explore documented academic, sporting, cultural and staff recognition from the school archives.' },
   'campus-life': { title: 'Campus Life | Chinmaya Vidyalaya Kolazhy', description: 'Discover school life through culture, clubs, student groups, service and a searchable collection of stories from the Chinmaya Vidyalaya archives.' },
@@ -33,6 +34,7 @@ function getPage(pathname) {
   if (/^\/cbse\/declarations?\/?$/.test(pathname)) return 'cbse-declarations';
   if (/^\/cbse\/accreditation\/?$/.test(pathname)) return 'cbse-accreditation';
   if (/^\/cbse\/affiliation\/?$/.test(pathname)) return 'cbse-affiliation';
+  if (/^\/cbse\/transfer-certificate\/?$/.test(pathname)) return 'cbse-transfer-certificate';
   if (/^\/contact\/?$/.test(pathname)) return 'contact';
   if (/^\/achievements\/?$/.test(pathname)) return 'achievements';
   if (/^\/campus-life\/?$/.test(pathname)) return 'campus-life';
@@ -90,6 +92,8 @@ export default function App() {
         <MandatoryDisclosure key="accreditation" section="accreditation" />
       ) : currentPage === 'cbse-affiliation' ? (
         <MandatoryDisclosure key="affiliation" section="affiliation" />
+      ) : currentPage === 'cbse-transfer-certificate' ? (
+        <MandatoryDisclosure key="transfer-certificate" section="transfer-certificate" />
       ) : currentPage === 'cbse-disclosure' ? (
         <MandatoryDisclosure />
       ) : (

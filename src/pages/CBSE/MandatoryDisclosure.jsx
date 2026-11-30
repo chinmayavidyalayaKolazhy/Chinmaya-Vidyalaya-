@@ -5,6 +5,7 @@ import { accreditationDocuments } from '../../content/cbseAccreditation';
 import { declarationDocuments } from '../../content/cbseDeclarations';
 import { cbseCurriculum, textBookDocuments } from '../../content/cbseTextBooks';
 import { schoolPhone } from '../../config/contact';
+import { transferCertificateDocuments } from '../../content/cbseTransferCertificates';
 
 import './MandatoryDisclosure.css';
 import './DisclosureDocuments.css';
@@ -14,7 +15,8 @@ export default function MandatoryDisclosure({ section = 'disclosure' }) {
   const isDeclaration = section === 'declarations';
   const isAffiliation = section === 'affiliation';
   const isAccreditation = section === 'accreditation';
-  const cbseDocuments = isTextBooks ? textBookDocuments : isDeclaration ? declarationDocuments : isAccreditation ? accreditationDocuments : isAffiliation ? affiliationDocuments : disclosureDocuments;
+  const isTransferCertificate = section === 'transfer-certificate';
+  const cbseDocuments = isTransferCertificate ? transferCertificateDocuments : isTextBooks ? textBookDocuments : isDeclaration ? declarationDocuments : isAccreditation ? accreditationDocuments : isAffiliation ? affiliationDocuments : disclosureDocuments;
   const [activeDoc, setActiveDoc] = useState(null);
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState('All');
@@ -91,16 +93,16 @@ export default function MandatoryDisclosure({ section = 'disclosure' }) {
             <span aria-hidden="true" className="cbse-breadcrumb__sep">/</span>
             <span>CBSE</span>
             <span aria-hidden="true" className="cbse-breadcrumb__sep">/</span>
-            <span aria-current="location">{isTextBooks ? 'Text Books' : isDeclaration ? 'Declarations' : isAccreditation ? 'Accreditation' : isAffiliation ? 'Affiliation' : 'Mandatory Public Disclosure'}</span>
+            <span aria-current="location">{isTransferCertificate ? 'Transfer Certificate' : isTextBooks ? 'Text Books' : isDeclaration ? 'Declarations' : isAccreditation ? 'Accreditation' : isAffiliation ? 'Affiliation' : 'Mandatory Public Disclosure'}</span>
           </nav>
 
           <div className="cbse-hero__content">
             <p className="eyebrow">{isTextBooks ? 'CBSE · Learning resources' : isDeclaration ? 'CBSE · School declarations' : 'CBSE Regulatory Compliance · Appendix IX'}</p>
             <h1 className="cbse-hero__title">
-              {isTextBooks ? <>Text Books & <em>Curriculum.</em></> : isDeclaration ? <>School <em>Declarations.</em></> : isAccreditation ? <>CBSE <em>Accreditation.</em></> : isAffiliation ? <>CBSE <em>Affiliation.</em></> : <>Mandatory <em>Public Disclosure.</em></>}
+              {isTransferCertificate ? <>Transfer <em>Certificates.</em></> : isTextBooks ? <>Text Books & <em>Curriculum.</em></> : isDeclaration ? <>School <em>Declarations.</em></> : isAccreditation ? <>CBSE <em>Accreditation.</em></> : isAffiliation ? <>CBSE <em>Affiliation.</em></> : <>Mandatory <em>Public Disclosure.</em></>}
             </h1>
             <p className="cbse-hero__lead">
-              {isTextBooks ? 'Browse the school’s textbook list for the academic year 2026–2027, or visit the CBSE Academic website for the linked curriculum. View the book list below or download a copy.' : isDeclaration ? 'Read the school’s declarations on homework, single-shift operation and science practicals, alongside the textbook list for 2026–2027. Select a document to view the original signed copy or download it.' : isAccreditation ? 'Browse school information and staff records, including non-teaching staff and primary and nursery teaching staff lists for 2025–2026. Select a document below to read it or download a copy.' : isAffiliation ? 'Browse our affiliation supporting documents, governing body record, textbook list, land document, affidavits and sample transfer certificate. Select a document below to read it or download a copy.' : <>In accordance with the directives of the Central Board of Secondary Education (CBSE),
+              {isTransferCertificate ? 'Browse and view the school’s transfer certificate records. Select a record to read it in the viewer.' : isTextBooks ? 'Browse the school’s textbook list for the academic year 2026–2027, or visit the CBSE Academic website for the linked curriculum. View the book list below or download a copy.' : isDeclaration ? 'Read the school’s declarations on homework, single-shift operation and science practicals, alongside the textbook list for 2026–2027. Select a document to view the original signed copy or download it.' : isAccreditation ? 'Browse school information and staff records, including non-teaching staff and primary and nursery teaching staff lists for 2025–2026. Select a document below to read it or download a copy.' : isAffiliation ? 'Browse our affiliation supporting documents, governing body record, textbook list, land document, affidavits and sample transfer certificate. Select a document below to read it or download a copy.' : <>In accordance with the directives of the Central Board of Secondary Education (CBSE),
               Chinmaya Vidyalaya Kolazhy maintains complete transparency by making all statutory certificates,
               affiliation orders, safety reports, academic calendars, and governance records publicly available.</>}
             </p>
@@ -226,10 +228,10 @@ export default function MandatoryDisclosure({ section = 'disclosure' }) {
                   {isOpen && <>
                     <p className="cbse-document__description">{doc.description}</p>
                     <div className="cbse-pdf-shell">
-                      <div className="cbse-document__toolbar"><span><strong>PDF document</strong>{doc.category} · {doc.fileSize}</span><div><a href={doc.fileUrl} target="_blank" rel="noopener noreferrer">Open in new tab ↗</a><a href={doc.fileUrl} download={doc.downloadName}>Download PDF ↓</a></div></div>
+                      <div className="cbse-document__toolbar"><span><strong>PDF document</strong>{doc.category} · {doc.fileSize}</span>{!isTransferCertificate && <div><a href={doc.fileUrl} target="_blank" rel="noopener noreferrer">Open in new tab ↗</a><a href={doc.fileUrl} download={doc.downloadName}>Download PDF ↓</a></div>}</div>
                       <iframe key={doc.id} className="cbse-document__viewer" src={`${doc.fileUrl}#toolbar=0&navpanes=0&pagemode=none&view=FitH&zoom=page-width`} title={doc.title} width="100%" height="900" />
                     </div>
-                    <p className="cbse-document__hint">Scroll inside the document to read all pages. If the preview is unavailable, <a href={doc.fileUrl} target="_blank" rel="noopener noreferrer">open the PDF in a new tab</a>.</p>
+                    <p className="cbse-document__hint">Scroll inside the document to read all pages. {!isTransferCertificate && <>If the preview is unavailable, <a href={doc.fileUrl} target="_blank" rel="noopener noreferrer">open the PDF in a new tab</a>.</>}</p>
                   </>}
                 </div>
               </article>;

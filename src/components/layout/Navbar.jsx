@@ -10,14 +10,14 @@ const destinations = [
   { label: 'About', items: ['About Chinmaya', 'Our Story', 'Motto', 'Vision & Values', "Principal’s Message", 'Management', 'Administration', 'Staff', 'Rules & Regulation'] },
   { label: 'Kindergarten', items: ['Early Learning', 'LKG & UKG', 'Learning Environment'] },
   { label: 'Academics', items: academicSections.map(([, label]) => label) },
-  { label: 'CBSE', items: ['Mandatory Public Disclosure', 'Affiliation', 'Accreditation', 'Declaration', 'Text Books'] },
+  { label: 'CBSE', items: ['Mandatory Public Disclosure', 'Affiliation', 'Accreditation', 'Declaration', 'Text Books', 'Transfer Certificate'] },
   { label: 'Campus Life', items: lifeSections.map(([, label]) => label) },
   { label: 'Incampus', items: ['Infrastructure', 'Verdant View', 'Facilities'] },
   { label: 'Achievements', items: ['Featured recognition', 'Browse achievements'] },
   { label: 'Admissions', items: ['Admission Process', 'Admission Form', 'Prospectus'] },
 ];
 const admissionLinks = { 'Admission Process': '/admissions#procedure', 'Admission Form': '/admissions#admission-form', Prospectus: '/admissions#prospectus' };
-const cbseLinks = { 'Mandatory Public Disclosure': '/cbse/mandatory-public-disclosure', Affiliation: '/cbse/affiliation', Accreditation: '/cbse/accreditation', Declaration: '/cbse/declarations', 'Text Books': '/cbse/text-books' };
+const cbseLinks = { 'Mandatory Public Disclosure': '/cbse/mandatory-public-disclosure', Affiliation: '/cbse/affiliation', Accreditation: '/cbse/accreditation', Declaration: '/cbse/declarations', 'Text Books': '/cbse/text-books', 'Transfer Certificate': '/cbse/transfer-certificate' };
 const lifeLinks = Object.fromEntries(lifeSections.map(([id, label]) => [label, id]));
 const academicLinks = Object.fromEntries(academicSections.map(([id, label]) => [label, id]));
 const campusLinks = { Infrastructure: 'infrastructure', 'Verdant View': 'verdant-view', Facilities: 'facilities' };
