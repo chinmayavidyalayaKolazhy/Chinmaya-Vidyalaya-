@@ -58,7 +58,7 @@ export default function Hero() {
         <div className="hero__actions">
           <EnquiryButton
             className="button button--primary">
-            Enquire Now <span aria-hidden="true">⟶</span>
+            Enquiry <span aria-hidden="true">⟶</span>
           </EnquiryButton>
           <button
             className="button button--outline"
@@ -74,6 +74,14 @@ export default function Hero() {
               <path d="m10 8 6 4-6 4Z" />
             </svg>
           </button>
+          <a
+            className="button button--primary"
+            href="https://docs.google.com/forms/d/e/1FAIpQLScu9shhq1DoX-A0VIMD3wjw_0_7Z7n8GES8q85Xjm92yZhuNg/viewform"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Register form for admission <span aria-hidden="true">⟶</span>
+          </a>
         </div>
         <p className="hero__welcome">
           Rooted in values.

@@ -102,3 +102,22 @@
   .navbar__inner > .menu-toggle { grid-column: 3; grid-row: 1; margin-left: 0; flex-shrink: 0; }
   .navbar__links { grid-column: 1 / -1; grid-row: 2; min-width: 0; }
 }
+
+/* Give the school name and campus address more visual weight in the navbar. */
+.school-brand strong { font-size: clamp(21px, 1.8vw, 27px); letter-spacing: -.025em; line-height: 1.12; }
+.school-brand small { font-size: clamp(12px, 1vw, 15px); line-height: 1.25; font-weight: 500; margin-top: 5px; }
+.school-brand__mark { width: 44px; }
+@media (max-width: 700px) {
+  .navbar__inner .school-brand strong { font-size: clamp(15px, 4vw, 20px); }
+  .navbar__inner .school-brand small { font-size: clamp(10px, 2.8vw, 12px); line-height: 1.15; white-space: normal; overflow: visible; text-overflow: clip; }
+}
+
+
+/* Scale the navbar logo with the enlarged school branding. */
+.school-brand__mark { width: 54px; height: 76px; }
+.navbar--floating .school-brand__mark { height: 62px; }
+@media (max-width: 700px) {
+  .navbar__inner .school-brand__mark { width: 34px; height: 58px; }
+  .navbar--floating .navbar__inner .school-brand__mark { height: 52px; }
+}
+

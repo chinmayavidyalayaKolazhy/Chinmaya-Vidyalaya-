@@ -1,3 +1,4 @@
+/*
 import { useEffect, useState } from 'react';
 import './AdmissionFloatingCard.css';
 
@@ -151,3 +152,4 @@ export default function AdmissionFloatingCard() {
     </aside>
   );
 }
+*/

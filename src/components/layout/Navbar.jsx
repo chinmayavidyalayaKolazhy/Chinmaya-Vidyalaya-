@@ -1,4 +1,4 @@
-import EnquiryButton from '../enquiry/EnquiryButton';
+﻿import EnquiryButton from '../enquiry/EnquiryButton';
 import { useEffect, useRef, useState } from 'react';
 import logo from '../../assets/images/chinmaya-logo.jpg';
 import './Navbar.css';
@@ -136,10 +136,10 @@ export default function Navbar({ currentPage = 'home' }) {
       })}
       <a href="/contact" aria-current={currentPage === "contact" ? "page" : undefined} onClick={() => { setMenuOpen(false); setOpenDropdown(null); }}>Contact Us</a>
       <a href={PARENT_PORTAL_URL} target="_blank" rel="noopener noreferrer" className="button button--parent-login navbar__mobile-link" onClick={() => { setMenuOpen(false); setOpenDropdown(null); }}>Parent Login</a>
-      <EnquiryButton onClick={() => { setMenuOpen(false); setOpenDropdown(null); }} className="button button--primary navbar__mobile-link">Enquire Now <span aria-hidden="true">⟶</span></EnquiryButton>
+      <EnquiryButton onClick={() => { setMenuOpen(false); setOpenDropdown(null); }} className="button button--primary navbar__mobile-link">Enquiry <span aria-hidden="true">⟶</span></EnquiryButton>
     </nav>
     <a href={PARENT_PORTAL_URL} target="_blank" rel="noopener noreferrer" className="button button--parent-login navbar__parent-login">Parent Login</a>
-    <EnquiryButton onClick={() => { setMenuOpen(false); setOpenDropdown(null); }} className="button button--primary navbar__enquire">Enquire Now <span aria-hidden="true">⟶</span></EnquiryButton>
+    <EnquiryButton onClick={() => { setMenuOpen(false); setOpenDropdown(null); }} className="button button--primary navbar__enquire">Enquiry <span aria-hidden="true">⟶</span></EnquiryButton>
     <button ref={toggle} className={`menu-toggle ${menuOpen ? 'is-open' : ''}`} aria-label={menuOpen ? 'Close menu' : 'Open menu'} aria-controls="primary-navigation" aria-expanded={menuOpen} onClick={() => { setMenuOpen(!menuOpen); setOpenDropdown(null); }}><span /><span /><span /></button>
   </div></header>;
 }

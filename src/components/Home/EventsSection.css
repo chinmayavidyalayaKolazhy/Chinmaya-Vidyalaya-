@@ -51,3 +51,26 @@
 /* Let portrait uploads keep their native shape so the player has no wide black side bands. */
 .event-details__video-column>.event-details__video{width:auto;height:auto;max-width:100%;max-height:min(72vh,680px);aspect-ratio:auto;object-fit:contain;margin-inline:auto}
 @media(max-width:760px){.event-details__video-column>.event-details__video{max-height:66vh}}
+
+/* Animated alumni heading in the site's navy and blue palette. */
+.alumnova-typewriter { margin: 0 0 12px; color: #112b58; font-size: clamp(1.65rem, 3vw, 2.45rem); font-weight: 800; letter-spacing: .02em; line-height: 1.15; white-space: nowrap; }
+@media (min-width: 1051px) { .event-details__copy-column { padding-top: clamp(45px, 5vw, 85px); } }
+@media (max-width: 760px) { .alumnova-typewriter { font-size: clamp(1.55rem, 7vw, 2.1rem); } }
+
+/* Place alumni registration inside the selected event details panel. */
+.event-details__register { width: fit-content; max-width: 100%; min-height: 48px; margin-bottom: 18px; padding-inline: 22px; text-align: center; }
+@media (max-width: 760px) { .event-details__register { min-height: 46px; margin-bottom: 14px; padding-inline: 18px; font-size: .9rem; } }
+
+
+/* Match the marked placement of the event category and registration action. */
+@media (min-width: 1051px) {
+  .event-details__copy-column { align-self: start; padding-top: clamp(95px, 8vw, 145px); }
+  .event-details__category { display: flex; width: fit-content; margin-bottom: 18px; }
+  .event-details__register { display: flex; }
+}
+
+
+/* Slightly reduce the selected event title size. */
+.event-details__copy-column h3 { font-size: clamp(1.5rem, 2vw, 2.1rem); }
+@media (max-width: 760px) { .event-details__copy-column h3 { font-size: 1.6rem; } }
+

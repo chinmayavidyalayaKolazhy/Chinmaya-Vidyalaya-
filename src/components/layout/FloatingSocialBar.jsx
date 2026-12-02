@@ -59,7 +59,7 @@ export default function FloatingSocialBar({ variant = 'floating' }) {
           rel="noopener noreferrer"
           aria-label={platform.ariaLabel}
           className={isInline ? 'social-bar__link' : 'floating-social-bar__link'}
-          style={{ '--social-brand-color': platform.brandColor }}
+          style={{ '--social-brand-color': platform.brandColor, color: platform.brandColor }}
           onClick={(event) => {
             if (!platform.url) {
               event.preventDefault();

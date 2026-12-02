@@ -34,3 +34,18 @@
   .hero__visual { height: 350px; border-radius: 65px 0 45px 0; }
 }
 .hero { scroll-margin-top: 110px; }
+
+/* Keep the complete Hero copy visible with the additional registration action. */
+@media (min-width: 1101px) {
+  .hero { height: auto; min-height: 630px; }
+  .hero__copy { padding-top: clamp(40px, 4vw, 66px); padding-bottom: 40px; }
+  .hero__welcome { margin-top: 24px; }
+}
+
+
+/* Keep the desktop headline clear of the curved campus image. */
+@media (min-width: 1101px) {
+  .hero__copy { width: 30%; max-width: 540px; }
+  .hero h1 { font-size: clamp(48px, 3.7vw, 68px); }
+}
+

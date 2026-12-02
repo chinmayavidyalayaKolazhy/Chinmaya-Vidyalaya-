@@ -1,7 +1,7 @@
 import Hero from '../../components/Home/Hero';
 import EventsSection from '../../components/Home/EventsSection';
 import HomeSections from '../../components/Home/HomeSections';
-import AdmissionFloatingCard from '../../components/Home/AdmissionFloatingCard';
+// import AdmissionFloatingCard from '../../components/Home/AdmissionFloatingCard';
 
 export default function Home() {
   return (
@@ -9,7 +9,7 @@ export default function Home() {
       <Hero />
       <EventsSection />
       <HomeSections />
-      <AdmissionFloatingCard />
+      {/* <AdmissionFloatingCard /> */}
     </main>
   );
 }

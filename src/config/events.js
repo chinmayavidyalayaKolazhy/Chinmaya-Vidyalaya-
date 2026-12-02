@@ -11,7 +11,7 @@ export const HOME_EVENTS = [
     published: true,
     enabled: true,
     order: 1,
-    title: "Grand Alumni Meet 2026",
+    title: "Grand Alumnova Meet School Premises",
     category: "Alumni Meet",
     date: "26–27 December 2026",
     time: "3:30–6:30 PM daily",

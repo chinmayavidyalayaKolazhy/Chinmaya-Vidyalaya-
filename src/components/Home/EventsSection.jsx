@@ -27,7 +27,11 @@ function EventDetails({ event }) {
       {posterUrl ? <Poster src={posterUrl} title={event.title} className="event-poster--large" /> : videoUrl ? <video className="event-details__video event-details__video--poster-only" src={videoUrl} poster={event.videoPoster} controls playsInline preload="metadata">Your browser does not support the video element.</video> : null}
     </div>
     <div className="event-details__copy-column">
+      <h2 className="alumnova-typewriter">ALUMNOVA 2026</h2>
       {event.category && <span className="event-details__category">{event.category}</span>}
+      <a className="events-section__register event-details__register" href={REGISTRATION_URL} target="_blank" rel="noreferrer">
+        Registration Form for Alumnova <span aria-hidden="true">↗</span>
+      </a>
       <h3 id="event-details-title">{event.title}</h3>
       {(event.date || event.time || event.venue) && <dl className="event-details__facts">
         {event.date && <div><dt>Date</dt><dd>{event.date}</dd></div>}
@@ -77,7 +81,7 @@ export default function EventsSection() {
     <div className="section-shell">
       <header className="events-section__header">
         <p className="eyebrow">EVENTS &amp; HIGHLIGHTS</p>
-        <div className="events-section__heading-row"><h2 id="events-heading">School Events &amp; <span>Activities</span></h2><a className="events-section__register" href={REGISTRATION_URL} target="_blank" rel="noreferrer">Register Now <span aria-hidden="true">↗</span></a></div>
+        <div className="events-section__heading-row"><h2 id="events-heading">School Events &amp; <span>Activities</span></h2></div>
         <p className="events-section__subtitle">Discover the events and activities happening at Chinmaya Vidyalaya.</p>
       </header>
       {(events.length > 1 || !selected) && <>
