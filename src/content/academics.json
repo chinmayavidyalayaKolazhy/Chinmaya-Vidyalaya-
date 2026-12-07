@@ -2,10 +2,6 @@
   "combinations": [
     {
       "raw": "English, Physics, Chemistry, Biology, Mathematics",
-      "source": {
-        "file": "SUBJECT COMBINATIONS OFFERED IN SENIOR SECONDARY.pdf",
-        "page": 1
-      },
       "id": "combination-1",
       "stream": "Science",
       "number": 1,
@@ -19,11 +15,7 @@
       "ambiguous": false
     },
     {
-      "raw": "English, Physics, Chemistry, Introductory Computer Science (Python), Mathematics",
-      "source": {
-        "file": "SUBJECT COMBINATIONS OFFERED IN SENIOR SECONDARY.pdf",
-        "page": 1
-      },
+      "raw": "English, Physics, Chemistry, Computer Science, Mathematics",
       "id": "combination-2",
       "stream": "Science",
       "number": 2,
@@ -31,38 +23,16 @@
         "English",
         "Physics",
         "Chemistry",
-        "Introductory Computer Science (Python)",
+        "Computer Science",
         "Mathematics"
       ],
       "ambiguous": false
     },
     {
-      "raw": "English, Physics, Chemistry, Biology, Hindi",
-      "source": {
-        "file": "SUBJECT COMBINATIONS OFFERED IN SENIOR SECONDARY.pdf",
-        "page": 1
-      },
+      "raw": "English, Physics, Chemistry, Biology, Sanskrit",
       "id": "combination-3",
       "stream": "Science",
       "number": 3,
-      "subjects": [
-        "English",
-        "Physics",
-        "Chemistry",
-        "Biology",
-        "Hindi"
-      ],
-      "ambiguous": false
-    },
-    {
-      "raw": "English, Physics, Chemistry, Biology, Sanskrit",
-      "source": {
-        "file": "SUBJECT COMBINATIONS OFFERED IN SENIOR SECONDARY.pdf",
-        "page": 1
-      },
-      "id": "combination-4",
-      "stream": "Science",
-      "number": 4,
       "subjects": [
         "English",
         "Physics",
@@ -73,86 +43,10 @@
       "ambiguous": false
     },
     {
-      "raw": "English, Physics, Chemistry, Biology, Malayalam",
-      "source": {
-        "file": "SUBJECT COMBINATIONS OFFERED IN SENIOR SECONDARY.pdf",
-        "page": 1
-      },
-      "id": "combination-5",
-      "stream": "Science",
-      "number": 5,
-      "subjects": [
-        "English",
-        "Physics",
-        "Chemistry",
-        "Biology",
-        "Malayalam"
-      ],
-      "ambiguous": false
-    },
-    {
-      "raw": "English, Physics, Chemistry, Biology, Informatics Practices",
-      "source": {
-        "file": "SUBJECT COMBINATIONS OFFERED IN SENIOR SECONDARY.pdf",
-        "page": 1
-      },
-      "id": "combination-6",
-      "stream": "Science",
-      "number": 6,
-      "subjects": [
-        "English",
-        "Physics",
-        "Chemistry",
-        "Biology",
-        "Informatics Practices"
-      ],
-      "ambiguous": false
-    },
-    {
-      "raw": "English, Physics, Chemistry, Biology, Introductory Computer Science (Python)",
-      "source": {
-        "file": "SUBJECT COMBINATIONS OFFERED IN SENIOR SECONDARY.pdf",
-        "page": 1
-      },
-      "id": "combination-7",
-      "stream": "Science",
-      "number": 7,
-      "subjects": [
-        "English",
-        "Physics",
-        "Chemistry",
-        "Biology",
-        "Introductory Computer Science (Python)"
-      ],
-      "ambiguous": false
-    },
-    {
-      "raw": "English, Physics, Chemistry, Biology, Physical Education",
-      "source": {
-        "file": "SUBJECT COMBINATIONS OFFERED IN SENIOR SECONDARY.pdf",
-        "page": 2
-      },
-      "id": "combination-8",
-      "stream": "Science",
-      "number": 8,
-      "subjects": [
-        "English",
-        "Physics",
-        "Chemistry",
-        "Biology",
-        "Physical Education"
-      ],
-      "ambiguous": false
-    },
-    {
       "raw": "English, Physics, Chemistry, Biology, Psychology",
-      "source": {
-        "file": "SUBJECT COMBINATIONS OFFERED IN SENIOR SECONDARY.pdf",
-        "page": 2
-      },
-      "id": "combination-9",
+      "id": "combination-4",
       "stream": "Science",
-      "number": 9,
+      "number": 4,
       "subjects": [
         "English",
         "Physics",
@@ -163,68 +57,52 @@
       "ambiguous": false
     },
     {
-      "raw": "English, Physics, Chemistry, Mathematics, Hindi",
-      "source": {
-        "file": "SUBJECT COMBINATIONS OFFERED IN SENIOR SECONDARY.pdf",
-        "page": 2
-      },
-      "id": "combination-10",
+      "raw": "English, Physics, Chemistry, Biology, Physical Education",
+      "id": "combination-5",
       "stream": "Science",
-      "number": 10,
+      "number": 5,
       "subjects": [
         "English",
         "Physics",
         "Chemistry",
-        "Mathematics",
-        "Hindi"
+        "Biology",
+        "Physical Education"
+      ],
+      "ambiguous": false
+    },
+    {
+      "raw": "English, Physics, Chemistry, Biology, Computer Science",
+      "id": "combination-6",
+      "stream": "Science",
+      "number": 6,
+      "subjects": [
+        "English",
+        "Physics",
+        "Chemistry",
+        "Biology",
+        "Computer Science"
       ],
       "ambiguous": false
     },
     {
       "raw": "English, Physics, Chemistry, Mathematics, Sanskrit",
-      "source": {
-        "file": "SUBJECT COMBINATIONS OFFERED IN SENIOR SECONDARY.pdf",
-        "page": 2
-      },
-      "id": "combination-11",
+      "id": "combination-7",
       "stream": "Science",
-      "number": 11,
+      "number": 7,
       "subjects": [
         "English",
         "Physics",
         "Chemistry",
         "Mathematics",
         "Sanskrit"
-      ],
-      "ambiguous": false
-    },
-    {
-      "raw": "English, Physics, Chemistry, Mathematics, Malayalam",
-      "source": {
-        "file": "SUBJECT COMBINATIONS OFFERED IN SENIOR SECONDARY.pdf",
-        "page": 2
-      },
-      "id": "combination-12",
-      "stream": "Science",
-      "number": 12,
-      "subjects": [
-        "English",
-        "Physics",
-        "Chemistry",
-        "Mathematics",
-        "Malayalam"
       ],
       "ambiguous": false
     },
     {
       "raw": "English, Physics, Chemistry, Mathematics, Physical Education",
-      "source": {
-        "file": "SUBJECT COMBINATIONS OFFERED IN SENIOR SECONDARY.pdf",
-        "page": 2
-      },
-      "id": "combination-13",
+      "id": "combination-8",
       "stream": "Science",
-      "number": 13,
+      "number": 8,
       "subjects": [
         "English",
         "Physics",
@@ -235,30 +113,22 @@
       "ambiguous": false
     },
     {
-      "raw": "English, Physics, Chemistry, Mathematics, Informatics Practices (Python)",
-      "source": {
-        "file": "SUBJECT COMBINATIONS OFFERED IN SENIOR SECONDARY.pdf",
-        "page": 2
-      },
-      "id": "combination-14",
+      "raw": "English, Physics, Chemistry, Mathematics, Psychology",
+      "id": "combination-9",
       "stream": "Science",
-      "number": 14,
+      "number": 9,
       "subjects": [
         "English",
         "Physics",
         "Chemistry",
         "Mathematics",
-        "Informatics Practices (Python)"
+        "Psychology"
       ],
       "ambiguous": false
     },
     {
       "raw": "English, Business Studies, Accountancy, Economics, Mathematics",
-      "source": {
-        "file": "SUBJECT COMBINATIONS OFFERED IN SENIOR SECONDARY.pdf",
-        "page": 2
-      },
-      "id": "combination-15",
+      "id": "combination-10",
       "stream": "Commerce",
       "number": 1,
       "subjects": [
@@ -271,12 +141,8 @@
       "ambiguous": false
     },
     {
-      "raw": "English, Business Studies, Accountancy, Economics, Informatics Practices (Python)",
-      "source": {
-        "file": "SUBJECT COMBINATIONS OFFERED IN SENIOR SECONDARY.pdf",
-        "page": 2
-      },
-      "id": "combination-16",
+      "raw": "English, Business Studies, Accountancy, Economics, Informatics Practices",
+      "id": "combination-11",
       "stream": "Commerce",
       "number": 2,
       "subjects": [
@@ -284,37 +150,15 @@
         "Business Studies",
         "Accountancy",
         "Economics",
-        "Informatics Practices (Python)"
-      ],
-      "ambiguous": false
-    },
-    {
-      "raw": "English, Business Studies, Accountancy, Economics, Hindi",
-      "source": {
-        "file": "SUBJECT COMBINATIONS OFFERED IN SENIOR SECONDARY.pdf",
-        "page": 2
-      },
-      "id": "combination-17",
-      "stream": "Commerce",
-      "number": 3,
-      "subjects": [
-        "English",
-        "Business Studies",
-        "Accountancy",
-        "Economics",
-        "Hindi"
+        "Informatics Practices"
       ],
       "ambiguous": false
     },
     {
       "raw": "English, Business Studies, Accountancy, Economics, Sanskrit",
-      "source": {
-        "file": "SUBJECT COMBINATIONS OFFERED IN SENIOR SECONDARY.pdf",
-        "page": 2
-      },
-      "id": "combination-18",
+      "id": "combination-12",
       "stream": "Commerce",
-      "number": 4,
+      "number": 3,
       "subjects": [
         "English",
         "Business Studies",
@@ -325,32 +169,10 @@
       "ambiguous": false
     },
     {
-      "raw": "English, Business Studies, Accountancy, Economics, Malayalam",
-      "source": {
-        "file": "SUBJECT COMBINATIONS OFFERED IN SENIOR SECONDARY.pdf",
-        "page": 2
-      },
-      "id": "combination-19",
-      "stream": "Commerce",
-      "number": 5,
-      "subjects": [
-        "English",
-        "Business Studies",
-        "Accountancy",
-        "Economics",
-        "Malayalam"
-      ],
-      "ambiguous": false
-    },
-    {
       "raw": "English, Business Studies, Accountancy, Economics, Physical Education",
-      "source": {
-        "file": "SUBJECT COMBINATIONS OFFERED IN SENIOR SECONDARY.pdf",
-        "page": 2
-      },
-      "id": "combination-20",
+      "id": "combination-13",
       "stream": "Commerce",
-      "number": 6,
+      "number": 4,
       "subjects": [
         "English",
         "Business Studies",
@@ -361,83 +183,52 @@
       "ambiguous": false
     },
     {
-      "raw": "English, History, Economics Psychology, Informatics Practices (Python)",
-      "source": {
-        "file": "SUBJECT COMBINATIONS OFFERED IN SENIOR SECONDARY.pdf",
-        "page": 2
-      },
-      "id": "combination-21",
+      "raw": "English, Business Studies, Accountancy, Economics, Psychology",
+      "id": "combination-14",
+      "stream": "Commerce",
+      "number": 5,
+      "subjects": [
+        "English",
+        "Business Studies",
+        "Accountancy",
+        "Economics",
+        "Psychology"
+      ],
+      "ambiguous": false
+    },
+    {
+      "raw": "English, History, Economics, Psychology, Mathematics",
+      "id": "combination-15",
       "stream": "Humanities",
       "number": 1,
       "subjects": [
         "English",
         "History",
-        "Economics Psychology",
-        "Informatics Practices (Python)"
+        "Economics",
+        "Psychology",
+        "Mathematics"
       ],
-      "ambiguous": true
+      "ambiguous": false
     },
     {
-      "raw": "English, History, Economics Psychology, Mathematics",
-      "source": {
-        "file": "SUBJECT COMBINATIONS OFFERED IN SENIOR SECONDARY.pdf",
-        "page": 2
-      },
-      "id": "combination-22",
+      "raw": "English, History, Economics, Psychology, Informatics Practices",
+      "id": "combination-16",
       "stream": "Humanities",
       "number": 2,
       "subjects": [
         "English",
         "History",
-        "Economics Psychology",
-        "Mathematics"
-      ],
-      "ambiguous": true
-    },
-    {
-      "raw": "English, History, Economics Psychology, Introductory Computer Science (Python)",
-      "source": {
-        "file": "SUBJECT COMBINATIONS OFFERED IN SENIOR SECONDARY.pdf",
-        "page": 2
-      },
-      "id": "combination-23",
-      "stream": "Humanities",
-      "number": 3,
-      "subjects": [
-        "English",
-        "History",
-        "Economics Psychology",
-        "Introductory Computer Science (Python)"
-      ],
-      "ambiguous": true
-    },
-    {
-      "raw": "English, History, Economics, Psychology, Hindi",
-      "source": {
-        "file": "SUBJECT COMBINATIONS OFFERED IN SENIOR SECONDARY.pdf",
-        "page": 2
-      },
-      "id": "combination-24",
-      "stream": "Humanities",
-      "number": 4,
-      "subjects": [
-        "English",
-        "History",
         "Economics",
         "Psychology",
-        "Hindi"
+        "Informatics Practices"
       ],
       "ambiguous": false
     },
     {
       "raw": "English, History, Economics, Psychology, Sanskrit",
-      "source": {
-        "file": "SUBJECT COMBINATIONS OFFERED IN SENIOR SECONDARY.pdf",
-        "page": 2
-      },
-      "id": "combination-25",
+      "id": "combination-17",
       "stream": "Humanities",
-      "number": 5,
+      "number": 3,
       "subjects": [
         "English",
         "History",
@@ -448,32 +239,10 @@
       "ambiguous": false
     },
     {
-      "raw": "English, History, Economics, Psychology, Malayalam",
-      "source": {
-        "file": "SUBJECT COMBINATIONS OFFERED IN SENIOR SECONDARY.pdf",
-        "page": 2
-      },
-      "id": "combination-26",
-      "stream": "Humanities",
-      "number": 6,
-      "subjects": [
-        "English",
-        "History",
-        "Economics",
-        "Psychology",
-        "Malayalam"
-      ],
-      "ambiguous": false
-    },
-    {
       "raw": "English, History, Economics, Psychology, Physical Education",
-      "source": {
-        "file": "SUBJECT COMBINATIONS OFFERED IN SENIOR SECONDARY.pdf",
-        "page": 3
-      },
-      "id": "combination-27",
+      "id": "combination-18",
       "stream": "Humanities",
-      "number": 7,
+      "number": 4,
       "subjects": [
         "English",
         "History",

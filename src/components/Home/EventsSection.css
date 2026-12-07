@@ -74,3 +74,8 @@
 .event-details__copy-column h3 { font-size: clamp(1.5rem, 2vw, 2.1rem); }
 @media (max-width: 760px) { .event-details__copy-column h3 { font-size: 1.6rem; } }
 
+/* Make the selected event's date, time, and venue easier to read. */
+.event-details__facts dd { font-size: 1.12rem; }
+.event-details__facts div::before { font-size: 1.1rem; }
+@media (max-width: 760px) { .event-details__facts dd { font-size: 1rem; } }
+

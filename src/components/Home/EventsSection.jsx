@@ -34,9 +34,9 @@ function EventDetails({ event }) {
       </a>
       <h3 id="event-details-title">{event.title}</h3>
       {(event.date || event.time || event.venue) && <dl className="event-details__facts">
+        {event.venue && <div><dt>Venue</dt><dd>{event.venue}</dd></div>}
         {event.date && <div><dt>Date</dt><dd>{event.date}</dd></div>}
         {event.time && <div><dt>Time</dt><dd>{event.time}</dd></div>}
-        {event.venue && <div><dt>Venue</dt><dd>{event.venue}</dd></div>}
       </dl>}
       {(event.fullDescription || event.summary || event.description) && <p className="event-details__description">{event.fullDescription || event.summary || event.description}</p>}
     </div>

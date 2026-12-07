@@ -3,7 +3,7 @@ import { content, streams, categories, defaultState, readAcademicState, academic
 import { whatsappNumber } from '../../config/contact';
 import './Academics.css';
 
-const subjects = [...new Set(content.combinations.flatMap(c => c.subjects))].filter(subject => subject !== 'Economics Psychology').sort();
+const subjects = [...new Set(content.combinations.flatMap(c => c.subjects))].sort();
 const classLabels = { 6: 'VI', 7: 'VII', 8: 'VIII', 9: 'IX', 10: 'X', 11: 'XI', 12: 'XII' };
 const assessmentAreas = [
   { title: 'Scholastic', text: 'Three periodic tests, half-yearly examination (VI–VIII), annual examination, notebook submission and subject enrichment activities.' },
@@ -142,14 +142,13 @@ export default function Academics() {
     </section>
 
     <section id="subject-combinations" className="academic-explorer academic-section" tabIndex={-1} aria-labelledby="subjects-title"><div className="academic-shell">
-      <div className="academic-section-heading"><p className="eyebrow">02 / Senior secondary · XI–XII</p><h2 id="subjects-title">Find a combination<br />that speaks to you.</h2><p>Explore the subject choices listed by the school across Science, Commerce and Humanities. Confirm current availability with the school before applying.</p></div>
+      <div className="academic-section-heading"><p className="eyebrow">02 / Class XI subject combinations</p><h2 id="subjects-title">Find a combination<br />that speaks to you.</h2><p>Explore the Class XI subject choices across Science, Commerce and Humanities. Confirm current availability with the school before applying.</p></div>
       <div className="academic-interactive">
         <div className="academic-streams" role="group" aria-label="Choose a stream" style={{ '--stream-index': streams.indexOf(state.stream) }}>{streams.map(stream => <button key={stream} aria-pressed={state.stream === stream} onClick={() => update({ stream, subject: '' }, { hash: '#subject-combinations' })}>{stream}<small>{content.combinations.filter(c => c.stream === stream).length} combinations</small></button>)}</div>
         <div className="academic-controls"><label>Contains subject<select aria-label="Contains subject" value={state.subject} onChange={e => update({ subject: e.target.value })}><option value="">All subjects</option>{subjects.map(s => <option key={s}>{s}</option>)}</select></label><button className="academic-reset" onClick={() => update({ stream: 'Science', subject: '' })}>Reset subject choices</button><p role="status">{combinations.length} {state.stream} combinations</p></div>
         <div ref={comboList}><CombinationRows rows={combinations} />{!combinations.length && <p className="academic-empty">No combinations match this subject in {state.stream}. Select another subject or reset your choices.</p>}</div>
       </div>
       <div className="academic-print-only">{streams.map(stream => <div key={stream}><h3>{stream}</h3><CombinationRows rows={content.combinations.filter(c => c.stream === stream)} /></div>)}</div>
-      <p className="academic-note">Three Humanities rows print “Economics Psychology” without a comma. That source wording is retained; please confirm the subject separation with the school.</p>
       <a href={enquiryUrl} target="_blank" rel="noopener noreferrer" className="academic-text-link">Enquire about subject choices <span aria-hidden="true">↗</span><span className="sr-only"> on WhatsApp (opens in a new tab)</span></a>
     </div></section>
 

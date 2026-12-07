@@ -80,7 +80,7 @@ export default function Hero() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Register form for admission <span aria-hidden="true">⟶</span>
+            Registration Form for Admission <span aria-hidden="true">⟶</span>
           </a>
         </div>
         <p className="hero__welcome">

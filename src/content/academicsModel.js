@@ -19,7 +19,7 @@ export function readAcademicState(search) {
   const state = { ...defaultState };
   for (const key of Object.keys(state)) if (params.has(key)) state[key] = params.get(key);
   if (!streams.includes(state.stream)) state.stream = defaultState.stream;
-  if (state.subject === 'Economics Psychology' || !content.combinations.some(c => c.subjects.includes(state.subject))) state.subject = '';
+  if (!content.combinations.some(c => c.subjects.includes(state.subject))) state.subject = '';
   if (!content.resources.some(r => r.class === state.class)) state.class = '';
   if (!['', 'Science', 'Commerce'].includes(state.paperStream)) state.paperStream = '';
   state.paperYear = '2021-2022';
